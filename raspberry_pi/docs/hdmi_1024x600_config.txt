@@ -1,0 +1,16 @@
+# Add these lines to /boot/firmware/config.txt for 1024x600 HDMI output
+# Edit on the Pi: sudo nano /boot/firmware/config.txt
+# Add this block near the top (after any existing HDMI settings) or in [all] section:
+
+# Force HDMI output group to DMT (Display Monitor Timings)
+hdmi_group=2
+# Force specific mode
+hdmi_mode=87
+# Define the custom resolution (1024 width, 600 height, 60Hz freq, aspect ratio 6, 0, 0, 0)
+hdmi_cvt=1024 600 60 6 0 0 0
+# Force HDMI even if no monitor is detected (good for headless setups)
+hdmi_force_hotplug=1
+# Boost signal strength (optional, helps if screen flickers)
+config_hdmi_boost=4
+
+# After saving, reboot: sudo reboot

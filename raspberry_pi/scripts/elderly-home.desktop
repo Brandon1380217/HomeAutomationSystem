@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Elderly Home Automation
+Comment=Auto-start the Elderly Home Automation GUI when the desktop session starts
+Exec=/home/fypuser/elderly-home-automation/raspberry_pi/scripts/start_app.sh
+Terminal=false
+Icon=utilities-system-monitor
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
+StartupNotify=false
